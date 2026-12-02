@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_residente"
+        android:icon="@drawable/ic_resident"
+        android:title="Residente" />
+    <item
+        android:id="@+id/nav_guardia"
+        android:icon="@drawable/ic_guard"
+        android:title="Guardia" />
+</menu>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">HomeAccess</string>
+
+    <!-- Inicio de Sesión -->
+    <string name="login_subtitulo">Control Inteligente de Acceso Residencial</string>
+    <string name="login_entorno_badge">Sistema de Acceso • Fraccionamiento</string>
+    <string name="rol_residente">Residente</string>
+    <string name="rol_guardia">Guardia</string>
+    <string name="hint_usuario_residente">Depto. o Usuario (ej. 7-302)</string>
+    <string name="hint_usuario_guardia">Usuario de Caseta (ej. guardia01)</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_iniciar_sesion">Ingresar al Sistema</string>
+    <string name="btn_cerrar_sesion">Salir</string>
+    <string name="btn_acceso_admin">Acceso Administrador • Usuarios</string>
+
+    <!-- Módulo Residente -->
+    <string name="btn_alerta_emergencia">Enviar Alerta de Emergencia a Caseta</string>
+    <string name="residente_titulo_registro">Nueva Autorización de Visita</string>
+    <string name="hint_visitante_frecuente">Cargar visitante frecuente (opcional)</string>
+    <string name="label_tipo_acceso">Tipo de ingreso:</string>
+    <string name="hint_visitante_nombre">Nombre completo del visitante o repartidor</string>
+    <string name="hint_placas">Placas del vehículo (ej. ABC-123-D)</string>
+    <string name="hint_vehiculo">Modelo y color (ej. Nissan Versa Blanco)</string>
+    <string name="hint_domicilio">Edificio / Departamento destino</string>
+    <string name="label_vigencia">Vigencia autorizada del pase:</string>
+    <string name="cb_guardar_favorito">Guardar en mis visitantes frecuentes</string>
+    <string name="btn_generar_qr">Generar Pase y Código QR</string>
+    <string name="btn_compartir_qr">Compartir QR</string>
+    <string name="btn_cerrar_qr">Ocultar</string>
+    <string name="titulo_mis_visitas">Visitas Programadas</string>
+    <string name="sin_visitas_registradas">Aún no tienes visitas registradas.</string>
+
+    <!-- Módulo Guardia -->
+    <string name="btn_acceso_sin_qr">Acceso sin QR</string>
+    <string name="btn_corte_turno">Corte de Turno</string>
+    <string name="guardia_titulo_validacion">Control y Validación en Caseta</string>
+    <string name="btn_escanear_qr">Escanear Código QR</string>
+    <string name="hint_codigo_manual">ID del pase (ej. HA-DEMO01)</string>
+    <string name="btn_validar_manual">Validar</string>
+    <string name="btn_confirmar_entrada">Confirmar Entrada</string>
+    <string name="btn_confirmar_salida">Confirmar Salida</string>
+    <string name="btn_denegar_acceso">Denegar Acceso</string>
+    <string name="btn_limpiar_resultado">Cerrar</string>
+
+    <string name="guardia_titulo_monitor">Monitor de Visitas en Caseta</string>
+    <string name="hint_buscar_visita_guardia">Buscar por placas, visitante, depto. o ID...</string>
+    <string name="sin_visitas_filtro">No hay visitas que coincidan con el filtro o búsqueda actual.</string>
+
+    <!-- Comunicación Residentes <-> Caseta -->
+    <string name="titulo_chat_residente">Comunicación Directa con Caseta</string>
+    <string name="subtitulo_chat_residente">Envía avisos, cambios de placas o reportes al guardia en turno.</string>
+    <string name="titulo_chat_guardia">Mensajes de Residentes en Caseta</string>
+    <string name="subtitulo_chat_guardia">Atiende consultas o problemáticas de todos los departamentos.</string>
+    <string name="hint_escribir_mensaje">Escribe un mensaje o problemática...</string>
+    <string name="hint_depto_destino">Departamento a responder</string>
+    <string name="btn_enviar_mensaje">Enviar</string>
+    <string name="sin_mensajes_chat">No hay mensajes en esta conversación.</string>
+
+    <!-- Incidencias -->
+    <string name="guardia_titulo_incidencia">Registrar Incidencia en Caseta</string>
+    <string name="hint_incidencia_pass_id">ID de pase relacionado (opcional)</string>
+    <string name="hint_incidencia_titulo">Motivo o título de la incidencia</string>
+    <string name="hint_incidencia_obs">Observaciones detalladas</string>
+    <string name="btn_tomar_foto">Tomar Foto de Evidencia</string>
+    <string name="btn_guardar_incidencia">Guardar Incidencia</string>
+    <string name="titulo_bitacora_incidencias">Bitácora de Incidencias</string>
+    <string name="sin_incidencias">No hay incidencias reportadas en este turno.</string>
+
+    <!-- Validaciones y Permisos -->
+    <string name="error_campo_obligatorio">Campo obligatorio</string>
+    <string name="error_placas_invalidas">Ingresa placas válidas (5 a 10 caracteres)</string>
+    <string name="error_vigencia_pasada">La fecha y hora de vigencia deben ser futuras</string>
+    <string name="permiso_camara_denegado">Se requiere permiso de cámara para escanear QR o tomar evidencia.</string>
+</resources>

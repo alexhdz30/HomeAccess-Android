@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="6dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Registra proveedores, servicios o ingresos extraordinarios autorizados en caseta:"
+            android:textColor="@color/ha_text_secondary"
+            android:textSize="12sp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:scrollbars="none">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupSinQrTipo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSinQrAuto"
+                    style="@style/Widget.HomeAccess.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Automóvil" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSinQrMoto"
+                    style="@style/Widget.HomeAccess.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Motocicleta" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSinQrPeatonal"
+                    style="@style/Widget.HomeAccess.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Peatonal" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSinQrDelivery"
+                    style="@style/Widget.HomeAccess.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Servicio / Delivery" />
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilSinQrNombre"
+            style="@style/Widget.HomeAccess.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Nombre o empresa (ej. Gas Natgy / CFE)"
+            app:startIconDrawable="@drawable/ic_person">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSinQrNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapWords"
+                android:maxLines="1"
+                android:textColor="@color/ha_text_primary"
+                android:textSize="13sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilSinQrPlacas"
+            style="@style/Widget.HomeAccess.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Placas (opcional si es peatonal)"
+            app:startIconDrawable="@drawable/ic_plate">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSinQrPlacas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters"
+                android:maxLength="10"
+                android:maxLines="1"
+                android:textColor="@color/ha_text_primary"
+                android:textSize="13sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilSinQrVehiculo"
+            style="@style/Widget.HomeAccess.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Unidad o motivo (ej. Pipa blanca / Mudanza)"
+            app:startIconDrawable="@drawable/ic_car">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSinQrVehiculo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences"
+                android:maxLines="1"
+                android:textColor="@color/ha_text_primary"
+                android:textSize="13sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilSinQrDestino"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="Destino (Depto. o Áreas Comunes)"
+            app:boxBackgroundColor="@color/ha_surface"
+            app:boxCornerRadiusBottomEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusTopStart="12dp"
+            app:startIconDrawable="@drawable/ic_building"
+            app:startIconTint="@color/ha_guard_accent">
+
+            <AutoCompleteTextView
+                android:id="@+id/actvSinQrDestino"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences"
+                android:textColor="@color/ha_text_primary"
+                android:textSize="13sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tiempo máximo autorizado en sitio:"
+            android:textColor="@color/ha_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupSinQrHoras"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSinQr1Hr"
+                style="@style/Widget.HomeAccess.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 hr" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSinQr2Hrs"
+                style="@style/Widget.HomeAccess.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="2 hrs" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSinQr4Hrs"
+                style="@style/Widget.HomeAccess.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4 hrs" />
+        </com.google.android.material.chip.ChipGroup>
+
+    </LinearLayout>
+</ScrollView>

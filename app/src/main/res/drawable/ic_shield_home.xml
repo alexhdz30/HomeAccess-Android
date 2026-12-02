@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Contorno exterior del escudo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,8L18,20v24c0,21.5 12.8,41.2 30,48c17.2,-6.8 30,-26.5 30,-48V20L48,8z" />
+
+    <!-- Interior del escudo en tono marino profundo -->
+    <path
+        android:fillColor="#072530"
+        android:pathData="M48,14L24,23.6v20.4c0,18.2 10.2,34.8 24,40.8c13.8,-6 24,-22.6 24,-40.8V23.6L48,14z" />
+
+    <!-- Techo de la casa -->
+    <path
+        android:fillColor="#EAB308"
+        android:pathData="M48,29L31,43h5v17h24V43h5L48,29z" />
+
+    <!-- Puerta de acceso en tono claro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,48h8v12h-8z" />
+</vector>

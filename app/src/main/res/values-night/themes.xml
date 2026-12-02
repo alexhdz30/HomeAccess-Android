@@ -1,0 +1,4 @@
+<!-- res/values-night/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.HomeAccess" parent="Base.Theme.HomeAccess" />
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/ha_surface"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="10dp">
+
+    <TextView
+        android:id="@+id/tvDialogDenegarSubtitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Selecciona el motivo oficial para rechazar el acceso:"
+        android:textColor="@color/ha_text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgMotivosDenegacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbMotivoPlacas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Placas no coinciden con el pase"
+            android:textColor="@color/ha_text_primary"
+            android:textSize="14sp"
+            app:buttonTint="@color/ha_error" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbMotivoIdentidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visitante sin identificación oficial"
+            android:textColor="@color/ha_text_primary"
+            android:textSize="14sp"
+            app:buttonTint="@color/ha_error" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbMotivoResidente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Residente rechazó el ingreso por llamada"
+            android:textColor="@color/ha_text_primary"
+            android:textSize="14sp"
+            app:buttonTint="@color/ha_error" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbMotivoOtro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Otro motivo de seguridad en caseta"
+            android:textColor="@color/ha_text_primary"
+            android:textSize="14sp"
+            app:buttonTint="@color/ha_error" />
+    </RadioGroup>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilDetalleDenegacion"
+        style="@style/Widget.HomeAccess.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Observación adicional (opcional)"
+        app:boxBackgroundColor="@color/ha_surface_tinted">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etDetalleDenegacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:maxLines="2"
+            android:textColor="@color/ha_text_primary"
+            android:textColorHint="@color/ha_text_secondary"
+            android:textSize="13sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

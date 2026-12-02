@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad Institucional HomeAccess -->
+    <color name="ha_primary">#0D3B4C</color>
+    <color name="ha_primary_dark">#072530</color>
+    <color name="ha_primary_container">#D6EBF2</color>
+    <color name="ha_on_primary_container">#072530</color>
+
+    <color name="ha_secondary">#1B7F6E</color>
+    <color name="ha_secondary_container">#D4F2EC</color>
+    <color name="ha_on_secondary_container">#0A3D34</color>
+
+    <!-- Acento Operativo Caseta / Guardia -->
+    <color name="ha_guard_accent">#1E3A5F</color>
+    <color name="ha_guard_container">#DBEAFE</color>
+
+    <!-- Superficies y Fondos -->
+    <color name="ha_background">#F1F5F9</color>
+    <color name="ha_surface">#FFFFFF</color>
+    <color name="ha_surface_tinted">#F8FAFC</color>
+    <color name="ha_outline">#94A3B8</color>
+    <color name="ha_outline_light">#CBD5E1</color>
+
+    <!-- Tipografía de Alto Contraste -->
+    <color name="ha_text_primary">#0F172A</color>
+    <color name="ha_text_secondary">#475569</color>
+    <color name="ha_text_hint">#64748B</color>
+
+    <!-- Colores Semánticos de Estado (Texto + Fondo Suave) -->
+    <color name="ha_success">#15803D</color>
+    <color name="ha_success_bg">#DCFCE7</color>
+
+    <color name="ha_info">#0369A1</color>
+    <color name="ha_info_bg">#E0F2FE</color>
+
+    <color name="ha_neutral">#334155</color>
+    <color name="ha_neutral_bg">#E2E8F0</color>
+
+    <color name="ha_warning">#B45309</color>
+    <color name="ha_warning_bg">#FEF3C7</color>
+
+    <color name="ha_error">#B91C1C</color>
+    <color name="ha_error_bg">#FEE2E2</color>
+</resources>

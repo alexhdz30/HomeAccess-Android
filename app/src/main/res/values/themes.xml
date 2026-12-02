@@ -1,0 +1,48 @@
+<!-- res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.HomeAccess" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ha_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/ha_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ha_on_primary_container</item>
+
+        <item name="colorSecondary">@color/ha_secondary</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSecondaryContainer">@color/ha_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ha_on_secondary_container</item>
+
+        <item name="colorSurface">@color/ha_surface</item>
+        <item name="colorOnSurface">@color/ha_text_primary</item>
+        <item name="colorSurfaceVariant">@color/ha_surface_tinted</item>
+        <item name="colorOnSurfaceVariant">@color/ha_text_secondary</item>
+        <item name="colorOutline">@color/ha_outline</item>
+        <item name="colorOutlineVariant">@color/ha_outline_light</item>
+        <item name="colorError">@color/ha_error</item>
+
+        <item name="android:colorBackground">@color/ha_background</item>
+        <item name="android:windowBackground">@drawable/bg_homeaccess_arch</item>
+        <item name="android:statusBarColor">@color/ha_primary_dark</item>
+    </style>
+
+    <style name="Theme.HomeAccess" parent="Base.Theme.HomeAccess" />
+
+    <style name="Widget.HomeAccess.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/ha_surface</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/ha_primary</item>
+        <item name="hintTextColor">@color/ha_primary</item>
+        <item name="android:textColorHint">@color/ha_text_hint</item>
+        <item name="startIconTint">@color/ha_primary</item>
+    </style>
+
+    <style name="Widget.HomeAccess.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/ha_surface_tinted</item>
+        <item name="chipStrokeColor">@color/ha_outline</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/ha_text_primary</item>
+        <item name="checkedIconTint">@color/ha_primary</item>
+    </style>
+</resources>
